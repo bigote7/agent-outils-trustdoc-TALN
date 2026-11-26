@@ -1,0 +1,7 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+logs/*.jsonl
+data/trustdoc.db
+data/generated-invoices/
